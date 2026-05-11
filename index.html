@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>anybot 検証用テストページ</title>
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-M87D3N4B');</script>
+  <!-- End Google Tag Manager -->
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+      background: #f7f7f8;
+      color: #1a1a1a;
+      line-height: 1.7;
+      padding: 60px 24px;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 48px 40px;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      letter-spacing: 0.02em;
+    }
+    .subtitle {
+      color: #888;
+      font-size: 13px;
+      margin-bottom: 32px;
+      font-family: "SF Mono", Monaco, monospace;
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #eee;
+    }
+    p { margin-bottom: 12px; color: #444; font-size: 14px; }
+    .status {
+      display: inline-block;
+      padding: 4px 10px;
+      background: #e8f5e9;
+      color: #2e7d32;
+      border-radius: 4px;
+      font-size: 12px;
+      font-family: "SF Mono", Monaco, monospace;
+      margin-bottom: 24px;
+    }
+    code {
+      background: #f0f0f3;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-size: 13px;
+      font-family: "SF Mono", Monaco, monospace;
+    }
+    .test-btn {
+      margin-top: 16px;
+      padding: 10px 20px;
+      background: #1a1a1a;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .test-btn:hover { background: #333; }
+  </style>
+</head>
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M87D3N4B"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <div class="container">
+    <h1>anybot 検証用テストページ</h1>
+    <div class="subtitle">test environment for popup / GTM verification</div>
+    <span class="status">● GTM-M87D3N4B connected</span>
+
+    <h2>このページについて</h2>
+    <p>
+      このページはGTM経由でpopupを配信するためのテスト環境です。
+      コンテナID <code>GTM-M87D3N4B</code> に接続されています。
+    </p>
+
+    <h2>動作確認用</h2>
+    <p>
+      GTM側でpopupタグを設定後、ページをリロードするとトリガーが発火します。
+      手動でイベントを発火させたい場合は下のボタンを使用してください。
+    </p>
+    <button class="test-btn" onclick="dataLayer.push({event: 'test_popup'});">
+      test_popup イベントを発火
+    </button>
+  </div>
+
+</body>
+</html>
